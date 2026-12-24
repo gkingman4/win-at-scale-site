@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --obsidian: #111827;
+  --crimson: #dc2626;
+  --gold: #ca8a04;
+  --teal: #0f766e;
+  --cloud: #f8fafc;
+  --ink: #111827;
+  --muted: #4b5563;
+  --line: #e5e7eb;
+}
+
+@theme inline {
+  --color-obsidian: var(--obsidian);
+  --color-crimson: var(--crimson);
+  --color-gold: var(--gold);
+  --color-teal: var(--teal);
+  --color-cloud: var(--cloud);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --font-display: var(--font-barlow);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--font-inter), Inter, sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-barlow), Barlow, sans-serif;
+}
+
+::selection {
+  background: #fecaca;
+  color: #111827;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+.kpi {
+  font-family: var(--font-jetbrains), "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
