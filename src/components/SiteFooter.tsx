@@ -1,4 +1,5 @@
 import { Wordmark } from "@/components/BrandMarks";
+import { clientLoginLink } from "@/lib/site";
 
 export function SiteFooter() {
   return (
@@ -21,13 +22,13 @@ export function SiteFooter() {
           <a href="#playbook" className="hover:text-white">
             Free Playbook
           </a>
-          <a href="https://winatscale.app" className="hover:text-white">
-            Client Login
+          <a href={clientLoginLink.href} className="hover:text-white">
+            {clientLoginLink.label}
           </a>
         </div>
       </div>
       <p className="mx-auto mt-10 max-w-6xl px-4 text-xs text-white/50 sm:px-6">
-        © 2026 Win at Scale. Marketing site for winatscale.com. Client workspace lives at winatscale.app.
+        © 2026 Win at Scale. All rights reserved.
       </p>
     </footer>
   );

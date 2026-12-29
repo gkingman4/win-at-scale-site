@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Wordmark } from "@/components/BrandMarks";
+import { clientLoginLink } from "@/lib/site";
 
 const LINKS = [
   { href: "#platform", label: "Platform" },
@@ -33,10 +34,10 @@ export function SiteHeader() {
         </nav>
         <div className="hidden items-center gap-3 lg:flex">
           <a
-            href="https://winatscale.app"
+            href={clientLoginLink.href}
             className="rounded-md border border-obsidian px-3.5 py-2 text-sm font-semibold text-obsidian hover:bg-cloud"
           >
-            Client Login
+            {clientLoginLink.label}
           </a>
           <a
             href="#walkthrough"
@@ -74,10 +75,11 @@ export function SiteHeader() {
               </a>
             ))}
             <a
-              href="https://winatscale.app"
+              href={clientLoginLink.href}
               className="rounded-md border border-obsidian px-3.5 py-2 text-center text-sm font-semibold"
+              onClick={() => setOpen(false)}
             >
-              Client Login
+              {clientLoginLink.label}
             </a>
             <a
               href="#walkthrough"
